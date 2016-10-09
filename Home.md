@@ -1,4 +1,4 @@
-这是FCC中国学员的维基百科，欢迎大家来这里写自己的学习心得和解题思路（点击右上角的**New Page**即可）。
+这是FCC中国学员的维基百科，欢迎大家来这里[写自己的学习心得和解题思路](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/_new)。
 
 ***
 
@@ -36,5 +36,4 @@ function chunkArrayInGroups (arr, size) {
 遇到这种时候，要学会类比，主动找到生活中一些类似的概念，这样理解起来会很轻松。
 
 希望对大家有帮助，也欢迎大家点击右上角的New Page来写自己的学习心得。^_^
-
 
