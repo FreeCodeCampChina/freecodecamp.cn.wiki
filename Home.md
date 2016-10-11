@@ -1,4 +1,4 @@
-这是FCC中国学员的维基百科，欢迎大家来这里[写自己的学习心得和解题思路](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/_new)。
+这是FCC中国学员的维基百科，欢迎大家来这里[写自己的学习心得和解题思路 ](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/_new)。
 
 ***
 
