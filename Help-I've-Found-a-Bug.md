@@ -9,6 +9,7 @@ myVar++;
 把87改为86才可以通过
 
 有关[Reverse Arrays with reverse]的挑战
+代码如下：
 var array = [1,2,3,4,5,6,7];
 var newArray = [];
 
