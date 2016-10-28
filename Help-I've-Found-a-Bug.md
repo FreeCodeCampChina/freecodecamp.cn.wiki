@@ -17,3 +17,6 @@ var newArray = [];
 
 newArray = array.reverse();
 这样为什么不能通过
+
+
+JavaScript 函数全局变量定义的题目 &&带参数函数定义的问题，有bug，回答正确但是uncapture is not defined————by user 1271140900
