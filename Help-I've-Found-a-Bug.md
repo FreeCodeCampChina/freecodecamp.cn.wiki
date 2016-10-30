@@ -19,7 +19,7 @@ newArray = array.reverse();
 这样为什么不能通过
 
 在Nest an Anchor Element within a Paragraph里通过不了，”你的p元素应该包含文本"View more "，注意more后面有一个空格。“
-代码如下// <p>view more <a href="http://www.freecatphotoapp.com">cat photos</a></p>
+代码如下 p>view more <a href="http://www.freecatphotoapp.com">cat photos</a>/p>
 
 
 JavaScript 函数全局变量定义的题目 &&带参数函数定义的问题，有bug，回答正确但是uncapture is not defined————by user 1271140900
