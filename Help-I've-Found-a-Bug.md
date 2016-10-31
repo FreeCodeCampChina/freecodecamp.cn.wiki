@@ -24,4 +24,3 @@ newArray = array.reverse();
 
 JavaScript 函数全局变量定义的题目 &&带参数函数定义的问题，有bug，回答正确但是uncapture is not defined————by user 1271140900
 
-Quoting Strings with Single Quotes 中并没有出现任何单引号包裹并且系统不允许添加单引号只能去除反斜杠导致无论如何编译都通不过。
