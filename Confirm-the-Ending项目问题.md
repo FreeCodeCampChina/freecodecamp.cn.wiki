@@ -27,3 +27,18 @@ function confirmEnding(str, target) {
   // -- Falcor
 }
 ```
+
+***
+好的代码应该是优雅简洁的。
+```
+function confirmEnding(str, target) {
+  // "Never give up and good luck will find you."
+  // -- Falcor
+  if(str.substr(str.length-target.length)==target){
+    return true;
+  }else{
+    return false;
+  }
+}
+confirmEnding("Bastian", "n");
+```
