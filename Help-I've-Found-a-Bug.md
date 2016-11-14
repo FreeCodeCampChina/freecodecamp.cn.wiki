@@ -1,3 +1,1 @@
-无法翻墙获得谷歌字体
-
-字体已经可以通过浏览器访问到，但还是无法提交。 
+alter the code $("button").prop("disabled", true) to $("button").prop("disabled", "true")
