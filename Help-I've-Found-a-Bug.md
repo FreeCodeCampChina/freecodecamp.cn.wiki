@@ -1,2 +1,1 @@
 alter the code $("button").prop("disabled", true) to $("button").prop("disabled", "true")
-在课程Front End Development Certification>HTML5 and CSS>Link to External Pages with Anchor Elements中，完成之后，Run Tests按钮不响应。快捷键也不响应。
