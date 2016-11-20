@@ -1,1 +1,0 @@
-alter the code $("button").prop("disabled", true) to $("button").prop("disabled", "true")
