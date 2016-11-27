@@ -1,1 +1,1 @@
-The page show "player.vimeo.com 意外终止了连接。" for me.
+“你的每一个单选按钮都分别嵌套于自己的 div 元素中，div 包含 class 属性 col-xs-6”，已完成上述要求，左侧检查项任然显示未完成。
