@@ -1,0 +1,2 @@
+把你的a元素嵌套进一个新的p元素（紧邻已有的h2元素之后），让段落的文本为View more cat photos，但是其中仅cat photos是一个链接，其余的是普通文本。
+<p>View more <a href="http://www.freecatphotoapp.com">cat photos</a></p>
