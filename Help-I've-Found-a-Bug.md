@@ -1,26 +1,9 @@
-Steamroller
-对嵌套的数组进行扁平化处理。你必须考虑到不同层级的嵌套。
-
-如果你被卡住了，记得开大招 Read-Search-Ask。尝试与他人结伴编程、编写你自己的代码。
-
-var result = new Array();
-function steamroller(arr) {
-  // I'm a steamroller, baby
- 	for(var i=0;i<arr.length;i++){
-		if(Array.isArray(arr[i])){
-			steamroller(arr[i]);
-		}else{
-			result.push(arr[i]);
-		}	
-	}
-  return result;
+function queue(arr, item) {
+  // Your code here
+  arr.push(item);
+  var arr1 = arr.shift();
+  return arr1;  // Change this line
 }
-
-steamroller([[["a"]], [["b"]]]);
-
-can't pass!!!
-
-
-Bootstrap挑战没有代码和问题显示
-使用Bootstrap 响应式复选框
-
+老外说：
+The function name has been nextInLine, not queue for maybe a year or so now.
+中文网站没更新
