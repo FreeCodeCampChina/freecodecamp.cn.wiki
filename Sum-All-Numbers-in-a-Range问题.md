@@ -4,16 +4,15 @@ Sum All Numbers in a Range中要求返回两个数字和数字之间的数字的
 var sum = 0;
 function sumAll(arr) {
   var lis = arr.sort(function (x,y) {
-    return Number(x) >Number(y);
+   return Number(x) >Number(y);
   });
   var max = lis.pop();
   var min = lis.pop();
   for(var i=min ;i<=max;i++) {
-    sum +=i;
+   sum +=i;
   }
   return sum;
   }
-  
   sumAll([10, 5]);
 `
 
