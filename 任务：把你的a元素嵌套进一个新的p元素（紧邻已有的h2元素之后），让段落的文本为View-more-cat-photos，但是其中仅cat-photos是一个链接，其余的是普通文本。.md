@@ -1,1 +1,0 @@
-<p>View more <a href="http://www.freecatphotoapp.com">cat photos</a></p>
