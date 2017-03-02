@@ -1,6 +1,7 @@
 Sum All Numbers in a Range中要求返回两个数字和数字之间的数字的和,我所得出的最后的值都是一值得但是确是显示失败.
 我的代码如下
-`
+
+```
 var sum = 0;
 function sumAll(arr) {
   var lis = arr.sort(function (x,y) {
@@ -14,5 +15,5 @@ function sumAll(arr) {
   return sum;
   }
   sumAll([10, 5]);
-`
+```
 
