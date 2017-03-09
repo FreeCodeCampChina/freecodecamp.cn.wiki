@@ -27,4 +27,5 @@
 改用
 ```
 <link rel="stylesheet" type="text/css" href="http://fonts.googleapis.com/css?family=Lobster">
+p.s 现在你的代码已经可以正常显示Lobster字体效果了，赶紧进入下一个挑战吧！
 ```
