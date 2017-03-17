@@ -1,8 +1,10 @@
 # 初级算法
 ## 目录
 - [翻转字符串(Reverse a String)](https://freecodecamp.cn/challenges/reverse-a-string)
-    - [[思路提示及答案|reverse-a-string]]
+    - [[思路提示及答案-by S1ngS1ng|reverse-a-string]]
 - [计算一个整数的阶乘(Factorialize a Number)](https://freecodecamp.cn/challenges/factorialize-a-number)
+    - [[思路提示及答案-by huluoyang|factorialize-a-number]]
+    - [[思路提示及答案-by S1ngS1ng|factorialize-a-number-S1ngS1ng]]
 - [检查回文字符串(Check for Palindromes)](https://freecodecamp.cn/challenges/check-for-palindromes)
 - [找出最长单词(Find the Longest word in a String)](https://freecodecamp.cn/challenges/find-the-longest-word-in-a-string)
 - [句中单词首字母大写(Title Case a Sentence)](https://freecodecamp.cn/challenges/title-case-a-sentence)
