@@ -1,7 +1,1 @@
-  Accessing Objects Properties with Variables
-var myDog = "Hunter";
-var dogs = {
-Fido: "Mutt", Hunter: "Doberman", Snoopie: "Beagle"
-}
-var breed = dogs[myDog]; // "_****# Hunter****_",//It is should not "Hunter",I think it is "Doberman".
-console.log(breed)// "Doberman"
+**请不要在 Wiki 版块提交 bug，点击上面的 Issues 即可提交**
