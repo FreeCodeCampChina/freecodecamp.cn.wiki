@@ -8,6 +8,7 @@
 - [检查回文字符串(Check for Palindromes)](https://freecodecamp.cn/challenges/check-for-palindromes)
     - [[思路提示及答案-by S1ngS1ng|check-for-palindromes]]
 - [找出最长单词(Find the Longest word in a String)](https://freecodecamp.cn/challenges/find-the-longest-word-in-a-string)
+    - [[思路提示及答案-by S1ngS1ng|find-the-longest-word-in-a-string]]
 - [句中单词首字母大写(Title Case a Sentence)](https://freecodecamp.cn/challenges/title-case-a-sentence)
 - [找出数组中的最大数(Return Largest Numbers in Arrays)](https://freecodecamp.cn/challenges/return-largest-numbers-in-arrays)
 - [检查字符串结尾(Confirm the Ending)](https://freecodecamp.cn/challenges/confirm-the-ending)
