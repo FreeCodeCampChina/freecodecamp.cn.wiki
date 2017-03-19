@@ -11,7 +11,8 @@
     - [[思路提示及答案-by S1ngS1ng|find-the-longest-word-in-a-string]]
 - [句中单词首字母大写(Title Case a Sentence)](https://freecodecamp.cn/challenges/title-case-a-sentence)
     - [[思路提示及答案-by S1ngS1ng|title-case-a-sentence]]
-- [找出数组中的最大数(Return Largest Numbers in Arrays)](https://freecodecamp.cn/challenges/return-largest-numbers-in-arrays)
+- [找出多个数组中的最大数(Return Largest Numbers in Arrays)](https://freecodecamp.cn/challenges/return-largest-numbers-in-arrays)
+    - [[思路提示及答案-by S1ngS1ng|return-largest-numbers-in-arrays]]
 - [检查字符串结尾(Confirm the Ending)](https://freecodecamp.cn/challenges/confirm-the-ending)
 - [重复输出字符串(Repeat a string repeat a string)](https://freecodecamp.cn/challenges/repeat-a-string-repeat-a-string)
 - [截断字符串(Truncate a string)](https://freecodecamp.cn/challenges/truncate-a-string)
