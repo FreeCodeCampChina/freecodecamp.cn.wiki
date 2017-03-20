@@ -14,6 +14,7 @@
 - [找出多个数组中的最大数(Return Largest Numbers in Arrays)](https://freecodecamp.cn/challenges/return-largest-numbers-in-arrays)
     - [[思路提示及答案-by S1ngS1ng|return-largest-numbers-in-arrays]]
 - [检查字符串结尾(Confirm the Ending)](https://freecodecamp.cn/challenges/confirm-the-ending)
+    - [[思路提示及答案-by S1ngS1ng|confirm-the-ending]]
 - [重复输出字符串(Repeat a string repeat a string)](https://freecodecamp.cn/challenges/repeat-a-string-repeat-a-string)
 - [截断字符串(Truncate a string)](https://freecodecamp.cn/challenges/truncate-a-string)
 - [猴子吃香蕉, 分割数组(Chunky Monkey)](https://freecodecamp.cn/challenges/chunky-monkey)
