@@ -20,6 +20,7 @@
 - [截断字符串(Truncate a string)](https://freecodecamp.cn/challenges/truncate-a-string)
     - [[思路提示及答案-by S1ngS1ng|truncate-a-string]]
 - [猴子吃香蕉, 分割数组(Chunky Monkey)](https://freecodecamp.cn/challenges/chunky-monkey)
+    - [[思路提示及答案-by S1ngS1ng|chunky-monkey]]
 - [截断数组(Slasher Flick)](https://freecodecamp.cn/challenges/slasher-flick)
 - [比较字符串(Mutations)](https://freecodecamp.cn/challenges/mutations)
 - [过滤数组假值(Falsy Bouncer)](https://freecodecamp.cn/challenges/falsy-bouncer)
