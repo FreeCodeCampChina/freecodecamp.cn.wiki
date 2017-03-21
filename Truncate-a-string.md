@@ -8,6 +8,16 @@
 - [String.slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/slice)
 - [String.substr()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/substr)
 
+## 思路提示
+- 首先应该想到，截取的逻辑大致分为两种情况：
+    1. 截取后，带 `...`
+    2. 截取后不带 `...`，这种情况其实就是输出 `str` 本身
+- 进一步考虑第一种情况，又分为两种：
+    1. `num > 3` 的时候，需要少截取三位，因为 `...` 的长度会计入结果长度
+    2. `num < 3` 的时候，正常截取，并把 `...` 加到结尾
+- 对于带 `...` 和不带 `...` 的情况，判断依据是 `num` 是否大于 `str.length`
+- 先想清楚这些，代码就很好写了
+
 ## 参考答案
 ### 基本答案
 ```js
@@ -28,12 +38,6 @@ function truncate(str, num) {
 ```
 #### 解释
 - 由于这道题目逻辑层次嵌套比较复杂，因此我决定不省略 `else` 了
-- 首先应该想到，截取的逻辑大致分为两种情况：
-    1. 截取后，带 `...`
-    2. 截取后不带 `...`，这种情况其实就是输出 `str` 本身
-- 进一步考虑第一种情况，又分为两种：
-    1. `num > 3` 的时候，需要少截取三位，因为 `...` 的长度会计入结果长度
-    2. `num < 3` 的时候，正常截取，并把 `...` 加到结尾
 - 用 `substr` 或者 `slice` 都是没问题的。而且这道题是从 0 开始，所以两个方法的第二个参数都为 `num`
 - 由于是根据长度来决定，因此我首先考虑到的是用 `substr`
 
