@@ -28,5 +28,6 @@
 - [过滤数组假值(Falsy Bouncer)](https://freecodecamp.cn/challenges/falsy-bouncer)
     - [[思路提示及答案-by S1ngS1ng|falsy-bouncer]]
 - [摧毁数组(Seek and Destroy)](https://freecodecamp.cn/challenges/seek-and-destroy)
+    - [[思路提示及答案-by S1ngS1ng|seek-and-destroy]]
 - [数组排序并找出元素索引(Where Do I belong)](https://freecodecamp.cn/challenges/where-do-i-belong)
 - [凯撒密码(Caesars Cipher)](https://freecodecamp.cn/challenges/caesars-cipher)
