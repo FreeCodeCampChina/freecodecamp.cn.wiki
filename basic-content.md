@@ -24,6 +24,7 @@
 - [截断数组(Slasher Flick)](https://freecodecamp.cn/challenges/slasher-flick)
     - [[思路提示及答案-by S1ngS1ng|slasher-flick]]
 - [比较字符串(Mutations)](https://freecodecamp.cn/challenges/mutations)
+    - [[思路提示及答案-by S1ngS1ng|mutations]]
 - [过滤数组假值(Falsy Bouncer)](https://freecodecamp.cn/challenges/falsy-bouncer)
 - [摧毁数组(Seek and Destroy)](https://freecodecamp.cn/challenges/seek-and-destroy)
 - [数组排序并找出元素索引(Where Do I belong)](https://freecodecamp.cn/challenges/where-do-i-belong)
