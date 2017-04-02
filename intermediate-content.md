@@ -3,6 +3,7 @@
 - [给定范围内的数字总和(Sum All Numbers in a Range)](https://freecodecamp.cn/challenges/sum-all-numbers-in-a-range)
     - [[思路提示及答案-by S1ngS1ng|sum-all-numbers-in-a-range]]
 - [比较两数组差异(Diff Two Arrays)](https://freecodecamp.cn/challenges/diff-two-arrays)
+    - [[思路提示及答案-by S1ngS1ng|diff-two-arrays]]
 - [罗马数字转换器(Roman Numeral Converter)](https://freecodecamp.cn/challenges/roman-numeral-converter)
 - [找出对象包含的特定键值对(Where art thou)](https://freecodecamp.cn/challenges/where-art-thou)
 - [句中查找替换(Search and Replace)](https://freecodecamp.cn/challenges/search-and-replace)
