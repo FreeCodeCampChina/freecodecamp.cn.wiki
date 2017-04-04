@@ -7,6 +7,7 @@
 - [罗马数字转换器(Roman Numeral Converter)](https://freecodecamp.cn/challenges/roman-numeral-converter)
     - [[思路提示及答案-by S1ngS1ng|roman-numeral-converter]]
 - [找出对象包含的特定键值对(Where art thou)](https://freecodecamp.cn/challenges/where-art-thou)
+    - [[思路提示及答案-by S1ngS1ng|where-art-thou]]
 - [句中查找替换(Search and Replace)](https://freecodecamp.cn/challenges/search-and-replace)
 - [儿童黑话（Pig Latin）(Pig Latin)](https://freecodecamp.cn/challenges/pig-latin)
 - [DNA 配对(DNA Pairing)](https://freecodecamp.cn/challenges/dna-pairing)
