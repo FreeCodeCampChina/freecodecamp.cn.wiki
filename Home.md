@@ -23,10 +23,10 @@
 最后把盛满香蕉的盘子(result)端给客人，完成任务。
 
 把上面的文字翻译成代码，就是：
-```
+```JS
 function chunkArrayInGroups (arr, size) {
-    for(var i=0,result=[];i<arr.length;i+=size){
-        result.push(arr.slice(i,i+size));
+    for (var i = 0, result=[]; i < arr.length; i += size){
+        result.push(arr.slice(i, i + size));
     }
     return result;
 }
