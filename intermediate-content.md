@@ -13,6 +13,7 @@
 - [儿童黑话(Pig Latin)](https://freecodecamp.cn/challenges/pig-latin)
     - [[思路提示及答案-by S1ngS1ng|pig-latin]]
 - [DNA 配对(DNA Pairing)](https://freecodecamp.cn/challenges/dna-pairing)
+    - [[思路提示及答案-by S1ngS1ng|dna-pairing]]
 - [寻找缺失的字母(Missing Letters)](https://freecodecamp.cn/challenges/missing-letters)
 - [基本布尔类型检查(Boo who)](https://freecodecamp.cn/challenges/boo-who)
 - [多个数组元素排序(Sorted Union)](https://freecodecamp.cn/challenges/sorted-union)
