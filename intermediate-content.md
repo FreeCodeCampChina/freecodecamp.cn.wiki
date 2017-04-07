@@ -17,6 +17,7 @@
 - [寻找缺失的字母(Missing Letters)](https://freecodecamp.cn/challenges/missing-letters)
     - [[思路提示及答案-by S1ngS1ng|missing-letters]]
 - [基本布尔类型检查(Boo who)](https://freecodecamp.cn/challenges/boo-who)
+    - [[思路提示及答案-by S1ngS1ng|boo-hoo]]
 - [多个数组元素排序(Sorted Union)](https://freecodecamp.cn/challenges/sorted-union)
 - [转换 HTML 实体字符(Convert HTML Entities)](https://freecodecamp.cn/challenges/convert-html-entities)
 - [字符串格式转换-短线连接格式(Spinal Tap Case)](https://freecodecamp.cn/challenges/spinal-tap-case)
