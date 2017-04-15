@@ -23,6 +23,7 @@
 - [转换 HTML 实体字符(Convert HTML Entities)](https://freecodecamp.cn/challenges/convert-html-entities)
     - [[思路提示及答案-by S1ngS1ng|convert-html-entities]]
 - [字符串格式转换-短线连接格式(Spinal Tap Case)](https://freecodecamp.cn/challenges/spinal-tap-case)
+    - [[思路提示及答案-by S1ngS1ng|spinal-tap-case]]
 - [斐波那契数列奇数项求和(Sum All Odd Fibonacci Numbers)](https://freecodecamp.cn/challenges/sum-all-odd-fibonacci-numbers)
 - [质数求和(Sum All Primes)](https://freecodecamp.cn/challenges/sum-all-primes)
 - [找出数字范围的最小公倍数(Smallest Common Multiple)](https://freecodecamp.cn/challenges/smallest-common-multiple)
