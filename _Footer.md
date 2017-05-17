@@ -1,1 +1,4 @@
-新<p>已经有View more cat photos，但是就是不通过
+<p>
+  <a href="http://www.freecatphotoapp.com">cat photos</a>
+  View more cat photos
+</p>
