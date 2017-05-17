@@ -1,1 +1,1 @@
-**请不要在 Wiki 版块提交 bug，点击上面的 Issues 即可提交**
+新<p>已经有View more cat photos，但是就是不通过
