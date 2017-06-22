@@ -17,8 +17,8 @@ Welcome to the freeCodeCamp-Code wiki!
 - [Lesson 5: Comment out HTML](https://freecodecamp.cn/challenges/comment-out-html)
   - [思路提示及答案 by Rafase282](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#comment-out-html)
 
-- [Lesson 6: Fill in the Blank with Placeholder Text]
-  -[思路提示及答案 by Rafase282]
+- [Lesson 6: Fill in the Blank with Placeholder Text]()
+  - [思路提示及答案 by Rafase282]()
 
 Lesson: Delete HTML Elements
 
