@@ -10,9 +10,12 @@ Welcome to the freeCodeCamp-Code wiki!
   - [思路提示及答案 by Rafase282](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#inform-with-the-paragraph-element)
   - [思路提示及答案－翻译 by 郭晓伟](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/HTML5-and-CSS%E8%A7%A3%E9%A2%98%E6%80%9D%E8%B7%AF#lesson-3-inform-with-the-paragraph-element)
 
-Lesson: Uncomment HTML
+- [Lesson 4: Uncomment HTML](https://freecodecamp.cn/challenges/uncomment-html)
+  - [思路提示及答案 by Rafase282](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#uncomment-html)
 
-Lesson: Comment out HTML
+- [Lesson: Comment out HTML](https://freecodecamp.cn/challenges/comment-out-html)
+  - [思路提示及答案 by Rafase282](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/HTML-&-CSS#comment-out-html)
+
 
 Lesson: Fill in the Blank with Placeholder Text
 
