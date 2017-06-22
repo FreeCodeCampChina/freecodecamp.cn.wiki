@@ -20,128 +20,191 @@ Welcome to the freeCodeCamp-Code wiki!
 - [Lesson 6: Fill in the Blank with Placeholder Text]()
   - [思路提示及答案 by Rafase282]()
 
-Lesson: Delete HTML Elements
+- [Lesson 7: Delete HTML Elements]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Change the Color of Text
+- [Lesson 8: Change the Color of Text]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use CSS Selectors to Style Elements
+- [Lesson 9: Use CSS Selectors to Style Elements]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use a CSS Class to Style an Element
+- [Lesson 10: Use a CSS Class to Style an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Style Multiple Elements with a CSS Class
+- [Lesson 11: Style Multiple Elements with a CSS Class]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Change the Font Size of an Element
+- [Lesson 12: Change the Font Size of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Set the Font Family of an Element
+- [Lesson 13: Set the Font Family of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Import a Google Font
+- [Lesson 14: Import a Google Font]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Specify How Fonts Should Degrade
+- [Lesson 15: Specify How Fonts Should Degrade]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Images to your Website
+- [Lesson 16: Add Images to your Website]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Size your Images
+- [Lesson 17: Size your Images]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Borders Around your Elements
+- [Lesson 18: Add Borders Around your Elements]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Rounded Corners with a Border Radius
+- [Lesson 19: Add Rounded Corners with a Border Radius]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Make Circular Images with a Border Radius
+- [Lesson 20: Make Circular Images with a Border Radius]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Link to External Pages with Anchor Elements
+- [Lesson 21: Link to External Pages with Anchor Elements]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Nest an Anchor Element within a Paragraph
+- [Lesson 22: Nest an Anchor Element within a Paragraph]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Make Dead Links using the Hash Symbol
+- [Lesson 23: Make Dead Links using the Hash Symbol]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Turn an Image into a Link
+- [Lesson 24: Turn an Image into a Link]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Alt Text to an Image for Accessibility
+- [Lesson 25: Add Alt Text to an Image for Accessibility]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create a Bulleted Unordered List
+- [Lesson 26: Create a Bulleted Unordered List]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create an Ordered List
+- [Lesson 27: Create an Ordered List]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create a Text Field
+- [Lesson 28: Create a Text Field]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Placeholder Text to a Text Field
+- [Lesson 29: Add Placeholder Text to a Text Field]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create a Form Element
+- [Lesson 30: Create a Form Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add a Submit Button to a Form
+- [Lesson 31: Add a Submit Button to a Form]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use HTML5 to Require a Field
+- [Lesson 32: Use HTML5 to Require a Field]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create a Set of Radio Buttons
+- [Lesson 33: Create a Set of Radio Buttons]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Create a Set of Checkboxes
+- [Lesson 34: Create a Set of Checkboxes]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Check Radio Buttons and Checkboxes by Default
+- [Lesson 35: Check Radio Buttons and Checkboxes by Default]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Nest Many Elements within a Single Div Element
+- [Lesson 36: Nest Many Elements within a Single Div Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Give a Background Color to a Div Element
+- [Lesson 37: Give a Background Color to a Div Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Set the ID of an Element
+- [Lesson 38: Set the ID of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use an ID Attribute to Style an Element
+- [Lesson 39: Use an ID Attribute to Style an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Adjusting the Padding of an Element
+- [Lesson 40: Adjusting the Padding of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Adjust the Margin of an Element
+- [Lesson 41: Adjust the Margin of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add a Negative Margin to an Element
+- [Lesson 42: Add a Negative Margin to an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Different Padding to Each Side of an Element
+- [Lesson 43: Add Different Padding to Each Side of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Add Different Margins to Each Side of an Element
+- [Lesson 44: Add Different Margins to Each Side of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Clockwise Notation to Specify the Padding of an Element
+- [Lesson 45: Use Clockwise Notation to Specify the Padding of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Clockwise Notation to Specify the Margin of an Element
+- [Lesson 46: Use Clockwise Notation to Specify the Margin of an Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Style the HTML Body Element
+- [Lesson 47: Style the HTML Body Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Inherit Styles from the Body Element
+- [Lesson 48: Inherit Styles from the Body Element]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Prioritize One Style Over Another
+- [Lesson 49: Prioritize One Style Over Another]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Override Styles in Subsequent CSS
+- [Lesson 50: Override Styles in Subsequent CSS]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Override Class Declarations by Styling ID Attributes
+- [Lesson 51: Override Class Declarations by Styling ID Attributes]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Override Class Declarations with Inline Styles
+- [Lesson 52: Override Class Declarations with Inline Styles]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Override All Other Styles by using Important
+- [Lesson 53: Override All Other Styles by using Important]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code for Specific Colors
+- [Lesson 54: Use Hex Code for Specific Colors]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Color Elements White
+- [Lesson 55: Use Hex Code to Color Elements White]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Color Elements Red
+- [Lesson 56: Use Hex Code to Color Elements Red]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Color Elements Green
+- [Lesson 57: Use Hex Code to Color Elements Green]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Color Elements Blue
+- [Lesson 58: Use Hex Code to Color Elements Blue]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Mix Colors
+- [Lesson 59: Use Hex Code to Mix Colors]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code to Color Elements Gray
+- [Lesson 60: Use Hex Code to Color Elements Gray]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Hex Code for Specific Shades of Gray
+- [Lesson 61: Use Hex Code for Specific Shades of Gray]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use Abbreviated Hex Code
+- [Lesson 62: Use Abbreviated Hex Code]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB values to Color Elements
+- [Lesson 63: Use RGB values to Color Elements]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Color Elements White
+- [Lesson 64: Use RGB to Color Elements White]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Color Elements Red
+- [Lesson 65: Use RGB to Color Elements Red]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Color Elements Green
+- [Lesson 66: Use RGB to Color Elements Green]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Color Elements Blue
+- [Lesson 67: Use RGB to Color Elements Blue]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Mix Colors
+- [Lesson 68: Use RGB to Mix Colors]()
+  - [思路提示及答案 by Rafase282]()
 
-Lesson: Use RGB to Color Elements Gray
+- [Lesson 69: Use RGB to Color Elements Gray]()
+  - [思路提示及答案 by Rafase282]()
