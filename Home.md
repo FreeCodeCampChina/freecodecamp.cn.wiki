@@ -1,4 +1,6 @@
-这是FCC中国学员的维基百科，欢迎大家来这里[写自己的学习心得和解题思路 ](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/_new)。
+这是FCC中国学员的维基百科，欢迎大家来这里[写自己的学习心得和解题思路](https://github.com/FreeCodeCampChina/freecodecamp.cn/wiki/_new)。
+我们在公众号FreeCodeCamp设置“课程导读”专栏，每周定期把优秀的解题思路分享给更多小伙伴参考。
+[S1ngS1ng](https://github.com/S1ngS1ng)同学一直坚持贡献算法部分的解题思路，其他部分我们和[Rafael J. Rodriguez](https://github.com/Rafase282)沟通后，从他的[wiki](https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki)引用，非常详细，不过是英文版，欢迎感兴趣的小伙伴一起来翻译。
 
 ***
 
