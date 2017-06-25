@@ -25,6 +25,7 @@
 - [字符串格式转换-短线连接格式(Spinal Tap Case)](https://freecodecamp.cn/challenges/spinal-tap-case)
     - [[思路提示及答案-by S1ngS1ng|spinal-tap-case]]
 - [斐波那契数列奇数项求和(Sum All Odd Fibonacci Numbers)](https://freecodecamp.cn/challenges/sum-all-odd-fibonacci-numbers)
+    - [[思路提示及答案-by S1ngS1ng|sum-all-odd-fibonacci-numbers]]
 - [质数求和(Sum All Primes)](https://freecodecamp.cn/challenges/sum-all-primes)
 - [找出数字范围的最小公倍数(Smallest Common Multiple)](https://freecodecamp.cn/challenges/smallest-common-multiple)
 - [按参数过滤数组(Finders Keepers)](https://freecodecamp.cn/challenges/finders-keepers)
