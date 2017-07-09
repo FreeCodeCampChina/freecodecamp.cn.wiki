@@ -29,8 +29,11 @@
 - [质数求和(Sum All Primes)](https://freecodecamp.cn/challenges/sum-all-primes)
     - [[思路提示及答案-by S1ngS1ng|sum-all-primes]]
 - [找出数字范围的最小公倍数(Smallest Common Multiple)](https://freecodecamp.cn/challenges/smallest-common-multiple)
+    - [[思路提示及答案-by S1ngS1ng|smallest-common-multiple]]
 - [按参数过滤数组(Finders Keepers)](https://freecodecamp.cn/challenges/finders-keepers)
+    - [[思路提示及答案-by S1ngS1ng|finders-keepers]]
 - [按参数删除数组元素(Drop it)](https://freecodecamp.cn/challenges/drop-it)
+    - [[思路提示及答案-by S1ngS1ng|drop-it]]
 - [数组扁平化(Steamroller)](https://freecodecamp.cn/challenges/steamroller)
 - [翻译二进制字符串(Binary Agents)](https://freecodecamp.cn/challenges/binary-agents)
 - [检查对象属性(Everything Be True)](https://freecodecamp.cn/challenges/everything-be-true)
