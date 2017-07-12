@@ -41,3 +41,4 @@
 - [检查对象属性(Everything Be True)](https://freecodecamp.cn/challenges/everything-be-true)
     - [[思路提示及答案-by S1ngS1ng|everything-be-true]]
 - [可选的参数(Arguments Optional)](https://freecodecamp.cn/challenges/arguments-optional)
+    - [[思路提示及答案-by S1ngS1ng|arguments-optional]]
