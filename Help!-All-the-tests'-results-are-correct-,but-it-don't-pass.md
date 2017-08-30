@@ -1,4 +1,4 @@
-function sym(args) {
+    function sym(args) {
 
   let a = Array.from(arguments);
   var arr = [];
