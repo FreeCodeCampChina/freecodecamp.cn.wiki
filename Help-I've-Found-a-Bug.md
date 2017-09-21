@@ -1,4 +1,5 @@
-# 如何提交 Bug
+# 求助，我发现了一个bug
+## 如何提交 Bug
 
 感谢你来为freeCodeCamp.cn提交Bug。
 
