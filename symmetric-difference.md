@@ -31,14 +31,14 @@ function getSym(arr1, arr2) {
     });
 
     // 得到在第二个数组，但不在第以个数组中的元素
-    result.concat(arr2.filter(function(e) {
-        return arr1.indexOf(e) === -1;
-    }))
+    var a = result.concat(arr2.filter(function(e) {
+        return a.indexOf(e) === -1;
+    }));
     
     // 去重
     return result.filter(function(e, i) {
         return result.indexOf(e) === i;
-    })
+    });
 }
 ```
 
