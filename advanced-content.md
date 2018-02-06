@@ -5,6 +5,7 @@
 - [数组的对称差(Symmetric Difference)](https://freecodecamp.cn/challenges/symmetric-difference)
     - [[思路提示及答案-by S1ngS1ng|symmetric-difference]](http://singsing.io/blog/fcc/advanced-symmetric-difference)
 - [计算找零(Exact Change)](https://freecodecamp.cn/challenges/exact-change)
+    - [[思路提示及答案-by S1ngS1ng|exact-change]]
 - [更新库存(Inventory Update)](https://freecodecamp.cn/challenges/inventory-update)
 - [字符串排列(No Repeats Please)](https://freecodecamp.cn/challenges/no-repeats-please)
 - [日期区间(Friendly Date Ranges)](https://freecodecamp.cn/challenges/friendly-date-ranges)
