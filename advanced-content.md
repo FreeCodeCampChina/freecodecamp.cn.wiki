@@ -12,5 +12,6 @@
     - [[思路提示及答案-by S1ngS1ng|no-repeats-please-S1ngS1ng]]
 - [日期区间(Friendly Date Ranges)](https://freecodecamp.cn/challenges/friendly-date-ranges)
 - [构造对象(Make a person)](https://freecodecamp.cn/challenges/make-a-person)
+    - [[思路提示及答案-by S1ngS1ng|make-a-person]]
 - [计算轨道周期(Map the Debris)](https://freecodecamp.cn/challenges/map-the-debris)
 - [找到另一半(Two Sum) (Pairwise)](https://freecodecamp.cn/challenges/pairwise)
