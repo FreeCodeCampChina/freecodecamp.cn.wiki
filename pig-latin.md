@@ -122,7 +122,7 @@ function translate(str) {
 ```js
 function translate(str) {
     return str.replace(/(\w*?)([aeiou])(\w*)/, function (_, before, vowel, after) {
-        return vowel + after + before || "w" + ay;
+        return vowel + after + (before || "w") + "ay";
     })
 }
 ```
