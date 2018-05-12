@@ -3,7 +3,7 @@
 <style>
   .red-text {
     color: red;font-family：Lobster;
-  
+  }
   p {
     font-size: 16px;
     font-family: Monospace;
