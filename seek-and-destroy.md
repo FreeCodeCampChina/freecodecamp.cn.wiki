@@ -8,7 +8,7 @@
 ## 参考链接
 - [Array.splice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [Array.slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
-- [argumnets](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/arguments)
+- [arguments](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/arguments)
 
 ## 思路提示
 - 上一道题目中我们用循环造了个 `filter` 的轮子。这道题同样可以通过手写循环来完成，思路与上一道题基本一致。只是这道题，我们是在操作一个数组与不定数量的数字
