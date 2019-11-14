@@ -15,6 +15,9 @@ json = json.filter(function(val) {
 
 ```
 THE statement:
+
 return(val.id!==1);
+
 should be 
+
 return(val.id!=1);
